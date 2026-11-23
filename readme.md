@@ -50,8 +50,6 @@ class: center, middle
 - [Conceptes avançats](avancats.html) <br>
 .small[Recursivitat. Orientació a objectes. Subtipus i variància de tipus. Clausures. Programació asíncrona.]
 
-- [Treball dirigit](treball.html)
-
 .footnote[.red[*] Podeu generar una versió en pdf fàcilment imprimint a fitxer.]
 
 ---
@@ -65,5 +63,7 @@ class: center, middle
 - [Inferència de tipus](inferencia-tipus.html) .red[(antic)]
 
 - [Antlr i Python](python-compis-old.html) .red[(antic)]
+
+- [Treball dirigit](treball.html) .red[(antic)]
 
 .footnote[.red[*] Podeu generar una versió en pdf fàcilment imprimint a fitxer.]
