@@ -1476,7 +1476,7 @@ subset Evens of Int where {$_ % 2 == 0}
 
 ```c++
 class Forma;
-class Quadrat: Forma;           // Forma és subtipus de Forma
+class Quadrat: Forma;           // Quadrat és subtipus de Forma
 
 double area(const Forma& f);
 
